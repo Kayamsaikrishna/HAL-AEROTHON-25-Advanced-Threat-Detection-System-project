@@ -1,0 +1,342 @@
+# HAL AEROTHON'25 - Advanced Threat Detection System
+# .gitignore file
+
+# ========================
+# DATASET DIRECTORIES
+# ========================
+Dataset/
+Dataset/*
+!Dataset/README.md
+
+# Specific dataset folders
+Dataset/arducopter_images/
+Dataset/images_rgb_train/
+Dataset/images_rgb_val/
+Dataset/images_thermal_train/
+Dataset/images_thermal_val/
+Dataset/SeaShips.v1-seaships.yolov8/
+Dataset/TriNet/
+Dataset/UAV-Eagle/
+Dataset/unified_dataset/
+Dataset/video_rgb_test/
+Dataset/video_thermal_test/
+Dataset/VSAlv1/
+Dataset/VisDrone_Dataset/
+Dataset/Vehicle_Detection_Image_Dataset/
+Dataset/KIIT-MiTA/
+Dataset/Overhead*.v*-*.voc/
+Dataset/Vedai.v*.voc/
+
+# ========================
+# MODEL WEIGHTS & OUTPUTS
+# ========================
+# Large model files (keep only essential ones)
+*.pt
+!models/yolov8n.pt
+!runs/**/weights/best.pt
+runs/**/weights/epoch*.pt
+runs/**/weights/last.pt
+
+# Training cache
+**/__pycache__/
+**/.ultralytics_cache/
+
+# ========================
+# VIDEO & MEDIA FILES
+# ========================
+# Surveillance recordings
+surveillance_recordings/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+
+# Image outputs (keep sample results)
+*.jpg
+*.jpeg
+*.png
+!runs/*/train/results.png
+!runs/*/train/confusion_matrix.png
+!runs/*/train/confusion_matrix_normalized.png
+!runs/*/train/BoxF1_curve.png
+!runs/*/train/BoxPR_curve.png
+!runs/*/train/BoxP_curve.png
+!runs/*/train/BoxR_curve.png
+!docs/images/*.png
+!docs/images/*.jpg
+!README_images/
+
+# ========================
+# DATABASE & LOGS
+# ========================
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+advanced_threat_log.db
+
+# Log files
+*.log
+logs/
+threat_system.log
+
+# Temporary intelligence exports
+*.json
+!config/*.json
+intelligence_exports/
+
+# ========================
+# PYTHON SPECIFIC
+# ========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ========================
+# IDE & EDITOR FILES
+# ========================
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*~
+*.swp
+*.swo
+*vim.session
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ========================
+# SYSTEM FILES
+# ========================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+
+# ========================
+# TEMPORARY & CACHE FILES
+# ========================
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+
+# Cache directories
+.cache/
+cache/
+tmp/
+temp/
+
+# ========================
+# CONFIGURATION & SECRETS
+# ========================
+# Configuration files with sensitive data
+config/secrets.yaml
+config/production.yaml
+.env.local
+.env.production
+.env.development
+
+# API keys and credentials
+*.key
+*.pem
+*.crt
+credentials.json
+secrets.json
+
+# ========================
+# DEVELOPMENT ARTIFACTS
+# ========================
+# Documentation build
+docs/_build/
+docs/build/
+site/
+
+# Coverage reports
+htmlcov/
+
+# Profiling data
+*.prof
+
+# ========================
+# CUSTOM PROJECT EXCLUDES
+# ========================
+# Surveillance system specific
+calibration_data/
+thermal_calibration/
+camera_profiles/
+
+# Custom model experiments
+experimental_models/
+model_tests/
+benchmark_results/
+
+# Performance profiling
+profiling_results/
+performance_dumps/
+
+# Test recordings (keep only samples)
+test_recordings/
+debug_videos/
+
+# Large annotation files
+annotations_backup/
+label_studio_exports/
+
+# AI training artifacts
+wandb/
+tensorboard_logs/
+mlruns/
+
+# Backup directories
+backups/
+old_versions/
+
+# ========================
+# KEEP IMPORTANT FILES
+# ========================
+# Force include important files even if they match patterns above
+!requirements.txt
+!setup.py
+!config/default_config.yaml
+!docs/README.md
+!models/README.md
+!scripts/*.py
+!tests/*.py

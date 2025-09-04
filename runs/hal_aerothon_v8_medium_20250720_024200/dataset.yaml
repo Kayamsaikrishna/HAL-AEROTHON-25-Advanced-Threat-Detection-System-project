@@ -1,0 +1,12 @@
+names:
+- person
+- military_personnel
+- drone
+- vessel
+- aircraft
+- vehicle
+nc: 6
+path: C:\Users\kayam_drhfn9o\HAL\Dataset\unified_dataset
+test: images/test
+train: images/train
+val: images/valid
